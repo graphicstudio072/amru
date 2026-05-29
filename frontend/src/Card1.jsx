@@ -10,7 +10,7 @@ function Card1(props) {
         <Card.Text>
           {props.description}
         </Card.Text>
-        <Button variant="primary" onClick={()=>props.deletecomplaint(props.index)}>Delete</Button>
+        <Button variant="primary" onClick={props.deleteComplaint}>Delete</Button>
       </Card.Body>
     </Card>
   );
